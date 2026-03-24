@@ -18,8 +18,8 @@ const transporter = nodemailer.createTransport({
 service:"gmail",
 
 auth:{
-user:"prathammpatil007@gmail.com",
-pass:"chca frea rpch jlvm"
+user:"sagarkukkugol@gmail.com",
+pass:"epxisiznareizmhe"
 }
 
 })
@@ -28,7 +28,7 @@ const mailOptions = {
 
 from:email,
 
-to:"prathammpatil007@gmail.com",
+to:"sagarkukkugol@gmail.com",
 
 subject:`Portfolio Contact from ${name}`,
 
